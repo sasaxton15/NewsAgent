@@ -1,12 +1,4 @@
 {
-  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": 1797888121,
-  "https://thenewstack.io/anthropic-opus-sonnet-5-6": 1797888121,
-  "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html": 1797888121,
-  "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html": 1797888121,
-  "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse": 1797888121,
-  "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents": 1797888121,
-  "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next": 1797888121,
-  "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462": 1797888121,
   "https://mistral.ai/news/mistral-discovery": 1797968700,
   "https://thenewstack.io/deepmind-security-oversight-agent": 1797968700,
   "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html": 1797968700,
@@ -51,5 +43,13 @@
   "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories": 1798395464,
   "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html": 1798395464,
   "https://fortune.com/2026/12/27/what-is-gaesa-cuban-military-secret-business-empire-communist-economy-us-intervention": 1798395464,
-  "https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027": 1798395464
+  "https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027": 1798395464,
+  "https://thenewstack.io/claude-generated-ci-checks": 1798499159,
+  "https://thenewstack.io/openssh-ai-vulnerability-scanner": 1798499159,
+  "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories": 1798499159,
+  "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories": 1798499159,
+  "https://www.fastcompany.com/91664170/trump-china-chips-ai-controls": 1798499159,
+  "https://www.fastcompany.com/91664126/us-cuba-attack-trump-what-to-know": 1798499159,
+  "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026": 1798499159,
+  "https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping": 1798499159
 }
